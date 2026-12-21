@@ -1,5 +1,16 @@
 # Astro Starter Kit: Minimal
 
+## Astro tutorial
+
+- Introduction Unit 1
+- Setup Unit 2
+- Pages Unit 3
+- Components Unit 4
+- Layouts Unit 5
+- Astro API Unit 6 - Astro Islands
+
+## Setup
+
 ```sh
 npm create astro@latest -- --template minimal
 ```
