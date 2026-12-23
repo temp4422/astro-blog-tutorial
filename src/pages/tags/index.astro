@@ -10,6 +10,7 @@ const tags = [...new Set(allPosts.map((post: any) => post.frontmatter.tags).flat
 // }
 
 const pageTitle = 'Tag Index'
+const base = import.meta.env.BASE_URL.replace(/\/$/, '')
 ---
 
 <style>
@@ -39,7 +40,7 @@ const pageTitle = 'Tag Index'
       tags.map((tag) => (
         // <li><a href={`/tags/${tag}`}>{tag}</a></li>
         <p class="tag">
-          <a href={`/tags/${tag}`}>{tag}</a>
+          <a href={`${base}/tags/${tag}`}>{tag}</a>
         </p>
       ))
     }
